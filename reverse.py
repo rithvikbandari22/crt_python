@@ -1,0 +1,9 @@
+s=input()
+i=0
+j=len(s)
+r=''
+while(i<len(s)):
+    r=r+s[j-1]
+    j=j-1
+    i=i+1
+print(r)
